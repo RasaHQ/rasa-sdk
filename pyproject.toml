@@ -4,7 +4,7 @@ build-backend = "poetry.core.masonry.api"
 
 [tool.poetry]
 name = "rasa-sdk"
-version = "3.22.0rc1"
+version = "3.23.0rc1"
 description = "Open source machine learning framework to automate text- and voice-based conversations: NLU, dialogue management, connect to Slack, Facebook, and more - Create chatbots and voice assistants"
 authors = [ "Rasa Technologies GmbH <hi@rasa.com>",]
 maintainers = [ "Tom Bocklisch <tom@rasa.com>",]
@@ -75,10 +75,6 @@ coloredlogs = ">=10,<16"
 sanic = "~25.12"
 typing-extensions = "~4.16.0"
 "ruamel.yaml" = "~0.19.1"
-websockets = [
-  { version = ">=10.0,<16", python = "<3.11" },
-  { version = ">=17.4,<18", python = ">=3.11" },
-]
 pluggy = "^1.0.0"
 pydantic = "~2.14.0"
 grpcio-health-checking = "~1.86.0"
@@ -86,8 +82,15 @@ opentelemetry-sdk = "~1.45.0"
 opentelemetry-exporter-otlp = "~1.45.0"
 opentelemetry-api = "~1.45.0"
 grpcio = "~1.86.0"
-certifi = ">=2026.10.19"  # GHSA-6q48-6c7w-9gw2 (compromised emSign root CAs)
+certifi = ">=2026.10.19"
 protobuf = "~7.36.0"
+[[tool.poetry.dependencies.websockets]]
+version = ">=10.0,<16"
+python = "<3.11"
+
+[[tool.poetry.dependencies.websockets]]
+version = ">=17.4,<18"
+python = ">=3.11"
 
 [tool.ruff.lint]
 ignore = [ "D100", "D101", "D102", "D103", "D104", "D105", "RUF005",]
