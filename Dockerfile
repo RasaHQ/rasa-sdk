@@ -3,7 +3,7 @@ ARG SETUPTOOLS_VERSION=83.0.0
 # Minimum pip version
 ARG PIP_MIN_VERSION=26.1
 # Recompute with: curl -fsSL https://bootstrap.pypa.io/get-pip.py | sha256sum
-ARG GET_PIP_SHA256=356e0d0de21cdc348c3394084d90939b85e4246c4d14c76aee6ca4f46646ea98
+ARG GET_PIP_SHA256=5e94c07a6edd97b0253953e677990add4f01a9ae5a56ee3ff00fbfa17156985f
 
 FROM ubuntu:24.04 AS base
 
