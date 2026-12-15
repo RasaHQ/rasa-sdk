@@ -9,7 +9,12 @@
     "3.15.x",
     "3.16.x",
     "3.17.x",
-    "3.18.x"
+    "3.18.x",
+    "3.19.x",
+    "3.20.x",
+    "3.21.x",
+    "3.22.x",
+    "3.23.x"
   ],
   "commitConflicts": true,
   "branchLabelMapping": {
