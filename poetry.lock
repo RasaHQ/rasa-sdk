@@ -2266,14 +2266,14 @@ shellingham = ">=1.3.0"
 
 [[package]]
 name = "types-protobuf"
-version = "7.37.0.20261223"
+version = "7.37.0.20261227"
 description = "Typing stubs for protobuf"
 optional = false
 python-versions = ">=3.10"
 groups = ["dev"]
 files = [
-    {file = "types_protobuf-7.37.0.20261223-py3-none-any.whl", hash = "sha256:07d61ccf1e2e2ffcb4ae9b1a1062209b84dc74b0596731470a8cd6595f4f3f4d"},
-    {file = "types_protobuf-7.37.0.20261223.tar.gz", hash = "sha256:e4d65ce1f6d5aba47c99c62f8ea3c79b39896e4a61ffd53e650f1bb5174f7e7a"},
+    {file = "types_protobuf-7.37.0.20261227-py3-none-any.whl", hash = "sha256:1ee0f0ff11c320ee7427c581fd06fed15f88068518e6ec247f74524e47f36fb6"},
+    {file = "types_protobuf-7.37.0.20261227.tar.gz", hash = "sha256:6d1478cd9d961d04e5933623f4f9d9f47076a88590e49ae34fcd7e4a36fb51ae"},
 ]
 
 [[package]]
@@ -2750,4 +2750,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<3.15"
-content-hash = "cfc9f8bbd886a2e4bb971a8a11137ba40cb3d0cff997a970d0c4839e277728e8"
+content-hash = "029e8347489397d70a9e0acc86afff81de92fc5214d353047e5d3c34cb725dad"
